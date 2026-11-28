@@ -1,0 +1,8 @@
+.pio/
+.venv/
+__pycache__/
+*.py[cod]
+*.jsonl
+observations/
+.DS_Store
+Thumbs.db
